@@ -1,0 +1,28 @@
+{
+  "model_name": "arthur-repo-rug-risk-48h",
+  "version": "1.00",
+  "input_tensor": "X",
+  "output_tensors": [
+    "risk_score",
+    "risk_class_id"
+  ],
+  "task": "Risk Models",
+  "risk_class_mapping": {
+    "0": "low",
+    "1": "medium",
+    "2": "high",
+    "3": "critical"
+  },
+  "features": [
+    "days_since_last_commit",
+    "commit_velocity_7d",
+    "new_contributors_30d",
+    "issue_burst_ratio",
+    "stars_growth_7d",
+    "license_missing",
+    "readme_risk_flags",
+    "suspicious_install_patterns",
+    "dependency_churn_14d",
+    "security_policy_exists"
+  ]
+}
